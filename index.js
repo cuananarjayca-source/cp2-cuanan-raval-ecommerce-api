@@ -17,6 +17,11 @@ const paymentRoutes = require("./routes/payment");
 const reviewRoutes = require("./routes/review");
 const stockRoutes = require("./routes/stock");
 const cors = require("cors");
+const corsOptions = {
+    origin: "http://localhost:5173, http://localhost:8000",
+    credentials: true,
+    optionSuccessStatus: 200
+};
 
 // APP INITIALIZATION 
 const app = express();
@@ -28,7 +33,7 @@ db.on("error", (err) => console.error("Connection error:", err));
 db.once("open", () => console.log("Now connected to MongoDB Atlas."));
 
 // MIDDLEWARE
-app.use(cors());
+app.use(cors(corsOptions));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true}));
 
