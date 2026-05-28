@@ -20,21 +20,11 @@
 * Login Page
 * Logout Page
 * Register Page
-* Admin Dashboard
-* Cart 
-* Orders
-* Payments
 
 ## Features by Arjay
 ### Product Resources
 * Product Catalog
 * Product Details
 * Home Page
-* Frontend Design
-* Sample Products 
-* Navbar 
-* Footer 
-* Sidebar 
- 
 
 
