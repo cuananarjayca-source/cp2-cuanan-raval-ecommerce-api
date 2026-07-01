@@ -18,7 +18,10 @@ const reviewRoutes = require("./routes/review");
 const stockRoutes = require("./routes/stock");
 const cors = require("cors");
 const corsOptions = {
-    origin: "http://localhost:5173, http://localhost:8000",
+    origin: [
+        'http://localhost:5173',
+        'https://b96fyj3206.execute-api.us-east-2.amazonaws.com/production'
+    ],
     credentials: true,
     optionSuccessStatus: 200
 };
